@@ -12,7 +12,6 @@
   <header class="masthead">
     <div class="wrap masthead-inner">
       <a class="brand" href="./" aria-label="拾图首页"><span class="mark" aria-hidden="true">✳</span> 拾图</a>
-      <a id="publish" class="publish" href="#publishing">发布到公开画廊&nbsp; ↗</a>
     </div>
   </header>
   <main class="wrap">
@@ -20,33 +19,19 @@
       <div>
         <div class="eyebrow"><span></span> PHOTO GALLERY</div>
         <h1 id="page-title">图片画廊<span>.</span></h1>
-        <p>收集、浏览与分享你的图片。</p>
+        <p>浏览公开图片，下载喜欢的原图。</p>
       </div>
-      <label id="dropzone" class="dropzone" for="picker">
-        <input id="picker" type="file" accept=".jpg,.jpeg,.png,.webp,.gif,.avif" multiple>
-        <span aria-hidden="true" class="upload-icon">↑</span>
-        <span><strong>选择图片</strong><small>或拖拽到这里 · 单张最大 20 MB</small></span>
-        <span class="drop-arrow" aria-hidden="true">↗</span>
-      </label>
     </section>
     <p class="status" id="status" role="status"></p>
     <section class="library" aria-label="图片列表">
       <div class="toolbar">
-        <div class="filters" aria-label="画廊">
-          <button id="public-tab" type="button" aria-pressed="true">公开画廊</button>
-          <button id="local-tab" type="button" aria-pressed="false">本机图片</button>
-        </div>
+        <span id="count" role="status"></span>
         <label class="search"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="搜索图片" aria-label="搜索图片"></label>
       </div>
-      <div class="list-meta"><p id="description"></p><span id="count"></span></div>
+      <p class="list-meta" id="description"></p>
       <div id="grid" class="grid"></div>
       <p id="empty" class="empty" hidden></p>
     </section>
-    <details id="publishing">
-      <summary>如何发布公开图片？</summary>
-      <p>本机图片保存在当前浏览器。要让其他人看到图片，请使用仓库管理账号把文件上传到 GitHub 仓库的 <code>site/gallery</code> 目录。GitHub Pages 部署完成后，图片会自动出现在公开画廊。</p>
-      <a id="repo-upload" hidden href="#">在 GitHub 上传图片&nbsp; ↗</a>
-    </details>
   </main>
   <footer class="wrap">拾图 <span>PHOTO GALLERY</span></footer>
   <dialog id="viewer" aria-labelledby="viewer-title">

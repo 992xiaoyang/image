@@ -1,6 +1,6 @@
 # 拾图 · 图片画廊
 
-选取或拖入图片后，可在「本机图片」浏览、搜索、下载和移除。图片存储在当前浏览器的 IndexedDB 内。访客也能访问「公开画廊」，它展示仓库维护者发布的图片。
+公开画廊支持浏览、搜索、预览和下载。使用 GitHub 仓库所有者账号 `992xiaoyang` 登录 GitHub 后，可在 [仓库的图片目录](https://github.com/992xiaoyang/image/upload/main/site/gallery) 上传和发布图片。上传前请检查画面、文件名和元数据中的个人信息、访问密钥及违规内容。
 
 ## GitHub Pages
 
@@ -11,6 +11,6 @@
 
 ## 本地预览
 
-运行 `node build.mjs`，然后从 `dist/` 启动静态 HTTP 服务器。本机上传、预览和下载使用浏览器功能，构建过程无需安装项目依赖。
+运行 `node build.mjs`，然后从 `dist/` 启动静态 HTTP 服务器。构建过程无需安装项目依赖。
 
 示例图片来自 [Unsplash](https://unsplash.com/license)。
